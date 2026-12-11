@@ -1,0 +1,8 @@
+{
+  "appId": "generated-by-wix-init",
+  "siteId": "generated-by-wix-init",
+  "outputDirectory": {
+    "client": "./dist/wix/client",
+    "server": "./dist/wix/server"
+  }
+}
